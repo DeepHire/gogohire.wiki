@@ -5,7 +5,7 @@
 - password
 ### RECEIVE
 - state : "success/fail"
-- message : "<descriptive message>"
+- message : "\<descriptive message\>"
 
 ## api/register (POST)
 ### SEND
