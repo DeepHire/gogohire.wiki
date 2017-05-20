@@ -13,7 +13,7 @@
 - password
 ### RECEIVE
 - state : "success/fail"
-- message : "<descriptive message>"
+- message : "\<descriptive message\>"
 
 ## api/create_job (POST)
 ### SEND
@@ -23,7 +23,7 @@
 - questionnaire_id
 ### RECEIVE
 - state : "success/fail"
-- message : "<descriptive message>"
+- message : "\<descriptive message\>"
 
 ## api/get_jobs (GET)
 ### SEND
@@ -52,7 +52,7 @@
 - [{name : value, resume : value}, ..., {...}]
 ### RECEIVE
 - state : "success/fail"
-- message : "<descriptive message>"
+- message : "\<descriptive message\>"
 
 ## api/create_applicant (POST)
 ### SEND
@@ -61,6 +61,6 @@
 - {name : value, resume : value}
 ### RECEIVE
 - state : "success/fail"
-- message : "<descriptive message>"
+- message : "\<descriptive message\>"
 
 
